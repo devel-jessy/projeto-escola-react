@@ -1,0 +1,27 @@
+.site-header{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:16px 24px;
+	background:#0b5a8a;
+	color:white;
+}
+.logo{
+	font-weight:700;
+    font-size:1.2rem;
+    
+}
+.nav-list{
+	list-style:none;
+	display:flex;
+	gap:16px;
+	margin:0;
+	padding:0;
+}
+.nav-list a{
+	color:white;
+	text-decoration:none;
+}
+.nav-list a:hover{
+	text-decoration:underline;
+}
